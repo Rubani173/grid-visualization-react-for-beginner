@@ -1,0 +1,41 @@
+.App {
+  text-align: center;
+  padding: 30px;
+  font-family: Arial, sans-serif;
+  background-color: #f7f9fb;
+  min-height: 100vh;
+}
+
+h2 {
+  color: #2a3d66;
+}
+
+.grid {
+  display: inline-block;
+  border: 2px solid #2a3d66;
+  margin-top: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.row {
+  display: flex;
+}
+
+.cell {
+  width: 60px;
+  height: 60px;
+  border: 1px solid #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+  font-weight: bold;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.cell:hover {
+  background-color: #cde5ff;
+  transform: scale(1.05);
+  cursor: pointer;
+}
